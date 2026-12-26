@@ -4,8 +4,8 @@
 This repository contains material deliberately prepared for public sharing. Each item must be reviewed for provenance, rights, attribution and privacy before publication.
 
 ## Material that must not be placed here
-- Private source code, unpublished architecture or internal design records from private projects.
-- Material copied from the private FLL repository or Heritage Vault without a separate publication decision.
+- Private source code, unpublished architecture or internal design records from private project repositories.
+- Material copied from any private project repository or private archive without a separate publication decision.
 - Credentials, tokens, private keys, account identifiers or personal information.
 - Unlicensed scans, complete copyrighted books, films, high-resolution artworks or other media that the repository is not authorised to redistribute.
 - Private creator artwork or correspondence.
